@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🎨 Estilos principais */
+body {
+  @apply bg-[#0a0a0a] text-white font-sans scroll-smooth;
+}
+
+nav {
+  @apply fixed top-0 left-0 w-full z-50 bg-[#0a0a0a]/70 backdrop-blur-md border-b border-yellow-600/20;
+}
+
+nav h1 {
+  @apply text-2xl font-serif text-yellow-500;
+}
+
+nav a {
+  @apply hover:text-yellow-500 transition;
+}
+
+/* 🔥 Seções */
+section {
+  @apply py-24 px-6;
+}
+
+.hero {
+  @apply h-screen flex flex-col items-center justify-center text-center;
+}
+
+.hero h2 {
+  @apply text-5xl md:text-6xl font-serif text-yellow-500 mb-6;
+}
+
+.hero p {
+  @apply text-white/80 mb-10 max-w-xl;
+}
+
+.hero a {
+  @apply bg-yellow-500 text-black font-semibold px-6 py-3 rounded-full hover:bg-white transition;
+}
+
+#sobre h3,
+#cardapio h3,
+#reserva h3 {
+  @apply text-4xl font-serif text-yellow-500 mb-6 text-center;
+}
+
+#sobre p {
+  @apply text-white/80 text-lg leading-relaxed text-center;
+}
+
+/* 🍽️ Cardápio */
+.card-grid {
+  @apply grid md:grid-cols-3 gap-8 max-w-6xl mx-auto;
+}
+
+.card {
+  @apply bg-[#0a0a0a] border border-yellow-600/30 rounded-2xl p-6 hover:scale-105 transition-transform;
+}
+
+.card img {
+  @apply rounded-xl mb-4 w-full h-40 object-cover;
+}
+
+.card h4 {
+  @apply text-2xl font-serif text-yellow-500 mb-2;
+}
+
+.card p {
+  @apply text-white/70 mb-3;
+}
+
+.card span {
+  @apply text-yellow-500 font-semibold;
+}
+
+/* 📅 Formulário */
+form input {
+  @apply w-full p-3 rounded-lg bg-[#1a1a1a] border border-yellow-600/30 text-white;
+}
+
+form button {
+  @apply bg-yellow-500 text-black font-semibold px-6 py-3 rounded-full hover:bg-white transition;
+}
+
+/* ⚫ Rodapé */
+footer {
+  @apply py-12 border-t border-yellow-600/20 bg-[#0b0b0b] text-center;
+}
+
+footer p {
+  @apply text-white/70;
+}
+
+footer a {
+  @apply text-yellow-500 hover:text-white transition;
+}
